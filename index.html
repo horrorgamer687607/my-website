@@ -2,90 +2,230 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Softy Pinko</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
-
   <body>
-    <header class="header">
+    <!-- NAVBAR -->
+    <header class="navbar">
       <div class="nav-container">
-        <!-- LOGO -->
-        <div class="logo">
-          <span>Dandelion Shop</span>
-        </div>
-
+        <img
+          src="https://themewagon.github.io/softy-pinko/assets/images/logo.png"
+          alt=""
+        />
         <nav class="nav-links">
-          <a href="#">Home</a>
-          <a href="#">About</a>
-          <a href="#">Services</a>
-          <a href="#">Pricing</a>
-          <a href="#">Contact</a>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#process">Work Process</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
         </nav>
       </div>
     </header>
 
-    <section class="hero">
+    <!-- HERO -->
+    <section id="home" class="hero">
       <div class="hero-content">
-        <h1>We offer the top strategies<br />to expand your business</h1>
-
+        <h1>We provide the best strategy<br />to grow your business</h1>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt
-          quidem voluptate veritatis. Amet, cumque quas. Quaerat dicta delectus
-          dolor nesciunt sequi iure hic facere eveniet, cumque aperiam mollitia
-          aliquid. Saepe
+          Softy Pinko is a professional landing page theme designed to help
+          businesses grow.
         </p>
-
-        <button class="hero-btn">Discover More</button>
+        <a href="#" class="btn">Discover More</a>
       </div>
-    </section>
-    <section class="services">
-      <div class="services-container">
-        <div class="service-card">
-          <div class="icon-box"></div>
-          <h3>Innovative Tactics</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum,
-            minima
-          </p>
-        </div>
-
-        <!-- CARD 2 -->
-        <div class="service-card">
-          <div class="icon-box"></div>
-          <h3>Reliable Bonds</h3>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellat
-            nesciunt, perferendis reiciendis laudantium enim verita
-          </p>
-        </div>
-
-        <!-- CARD 3 -->
-        <div class="service-card">
-          <div class="icon-box"></div>
-          <h3>Powerful Marketing Solutions</h3>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi
-            minima mollitia expedita commodi/p>
-          </p>
-        </div>
-      </div>
+      <div class="hero-curve"></div>
     </section>
 
-    <!-- ABOUT / DISCUSSION SECTION -->
-    <section class="about">
-      <div class="about-container">
-        <!-- LEFT IMAGE -->
-        <div class="about-image"></div>
+    <!-- SERVICES -->
+    <section id="services" class="services">
+      <div class="container grid-3">
+        <div class="service-card">
+          <div class="icon-box">
+            <img
+              src="https://themewagon.github.io/softy-pinko/assets/images/featured-item-01.png"
+              alt=""
+            />
+          </div>
+          <h3>Modern Strategy</h3>
+          <p>Customize anything in this template to fit your website needs.</p>
+        </div>
 
-        <!-- RIGHT CONTENT -->
-        <div class="about-text">
+        <div class="service-card">
+          <div class="icon-box">
+            <img
+              src="https://themewagon.github.io/softy-pinko/assets/images/featured-item-01.png"
+              alt=""
+            />
+          </div>
+          <h3>Best Relationship</h3>
+          <p>Contact us immediately if you have a question in mind.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="icon-box">
+            <img
+              src="https://themewagon.github.io/softy-pinko/assets/images/featured-item-01.png"
+              alt=""
+            />
+          </div>
+          <h3>Ultimate Marketing</h3>
+          <p>You just need to tell your friends about our free templates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container about-flex">
+        <img
+          src="https://themewagon.github.io/softy-pinko/assets/images/left-image.png"
+          alt=""
+        />
+        <div>
           <h2>Let’s discuss about your project</h2>
           <p>
             Nullam sit amet purus libero. Etiam ullamcorper nisl ut augue
-            blandit, at finibus leo efficitur.
+            blandit.
           </p>
         </div>
       </div>
     </section>
+
+    <!-- WORK PROCESS -->
+    <section id="process" class="process">
+      <h2>Work Process</h2>
+
+      <div class="container grid-6">
+        <div class="process-card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3917/3917743.png"
+            alt=""
+          />
+          <h4>Get Ideas</h4>
+          <p>Brainstorm creative solutions.</p>
+        </div>
+
+        <div class="process-card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3917/3917743.png"
+            alt=""
+          />
+          <h4>Sketch Up</h4>
+          <p>Draw rough layouts.</p>
+        </div>
+
+        <div class="process-card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3917/3917743.png"
+            alt=""
+          />
+          <h4>Discuss</h4>
+          <p>Share ideas with team.</p>
+        </div>
+
+        <div class="process-card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3917/3917743.png"
+            alt=""
+          />
+          <h4>Revise</h4>
+          <p>Improve and polish.</p>
+        </div>
+
+        <div class="process-card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3917/3917743.png"
+            alt=""
+          />
+          <h4>Approve</h4>
+          <p>Finalize the project.</p>
+        </div>
+
+        <div class="process-card">
+          <img
+            src="https://cdn-icons-png.flaticon.com/128/3917/3917743.png"
+            alt=""
+          />
+          <h4>Launch</h4>
+          <p>Deliver to users.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="blog" id="blog">
+      <div class="section-title">
+        <h2>Blog Entries</h2>
+        <p>
+          Integer molestie aliquam gravida. Nullam nec arcu finibus, imperdiet
+          nulla vitae, placerat nibh.
+        </p>
+      </div>
+
+      <div class="blog-container">
+        <!-- BLOG CARD 1 -->
+        <div class="blog-card">
+          <img
+            src="https://themewagon.github.io/softy-pinko/assets/images/blog-item-01.png"
+            alt=""
+          />
+
+          <h3>Vivamus ac vehicula dui</h3>
+          <p>
+            Cras aliquet ligula dui, vitae fermentum velit tincidunt id.
+            Praesent eu finibus nunc.
+          </p>
+
+          <a href="#" class="blog-btn">READ MORE</a>
+        </div>
+
+        <!-- BLOG CARD 2 -->
+        <div class="blog-card">
+          <img
+            src="https://themewagon.github.io/softy-pinko/assets/images/blog-item-02.png"
+            alt=""
+          />
+          <h3>Phasellus convallis augue</h3>
+          <p>Aliquam commodo ornare nisl, et scelerisque nisl dignissim ac.</p>
+          <a href="#" class="blog-btn">READ MORE</a>
+        </div>
+
+        <!-- BLOG CARD 3 -->
+        <div class="blog-card">
+          <img
+            src="https://themewagon.github.io/softy-pinko/assets/images/blog-item-03.png"
+            alt=""
+          />
+          <h3>Nam gravida purus non</h3>
+          <p>
+            Maecenas eu erat vitae dui convallis consequat vel gravida nulla.
+          </p>
+          <a href="#" class="blog-btn">READ MORE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2>Talk To Us</h2>
+
+      <form>
+        <input type="text" placeholder="Full Name" />
+        <input type="email" placeholder="Email" />
+        <textarea placeholder="Your Message"></textarea>
+        <button class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 Softy Pinko. All Rights Reserved.</p>
+    </footer>
   </body>
 </html>
